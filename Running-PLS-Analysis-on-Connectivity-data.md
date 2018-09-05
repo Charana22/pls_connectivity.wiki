@@ -3,6 +3,7 @@ Once the connectivity matrices have been created for each subject, you can run y
 First open matlab and cd to the directory where you want to save the output files. Copy the mainPLS.m from <path/to/scripts/> to your folder. To run the mainPLS.m script type the following in the matlab terminal
 
 `addpath(genpath('<path/to/scripts>')) % This adds the folder containing the scripts to Matlab's path.`
+
 `mainPLS % To run the mainPLS script`
 
 **NOTE:** Before running mainPLS.m make sure the following variables are properly set. Open the mainPLS.m script in Matlab's editor and check if the values of each of the following variables are properly assigned.
