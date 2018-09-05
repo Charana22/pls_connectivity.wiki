@@ -10,6 +10,8 @@ The main scripts to run the analysis are discussed in the following two subsecti
 * Created MAT files for your ROIs (Click here to find out how)
 * Created design files (SPM.mat) for all your subjects.
 * Created Onset.mat files for each subject and condition.
+
+This wiki is under construction. For any further information you may contact me.
   
 
 
