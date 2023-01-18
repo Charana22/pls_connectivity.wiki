@@ -7,11 +7,11 @@ The main scripts to run the analysis are discussed in the following two subsecti
 
 **NOTE:** Before running any Functional Connectivity analysis make sure you have:
 
-* Created MAT files for your ROIs (Click here to find out how)
+* Created MAT files for your ROIs 
 * Created design files (SPM.mat) for all your subjects.
 * Created Onset.mat files for each subject and condition.
 
-This wiki is under construction. For any further information you may contact me.
+This wiki is under construction. For any further information you may contact me at charana.rajagopal@gmail.com.
   
 
 
